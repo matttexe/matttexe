@@ -1,8 +1,8 @@
-<img src="./assets/banner.jpg" width="100%" alt="Black and white mountain above the clouds, with a lone samurai standing on a cliff" />
+<img src="./assets/banner.jpg" width="100%" alt="black and white mountain above the clouds, with a lone samurai standing on a cliff" />
 
 <h1 align="center">matt</h1>
 
-<p align="center">Full-Stack Developer · Cybersecurity · São&nbsp;Paulo</p>
+<p align="center">full-stack developer · cybersecurity · são&nbsp;paulo</p>
 
 <p align="center">
   <a href="https://github.com/matttexe?tab=repositories&sort=stargazers"><img src="./assets/link-stars.svg" height="28" alt="stars: 0" /></a>
@@ -12,58 +12,58 @@
 
 ---
 
-### About Me · 自己紹介
+### about me · 自己紹介
 
-Full-stack developer in São Paulo, moving into cybersecurity. I work with Python, C#, PHP, JavaScript and Flutter, from freelance projects to a system I built alone that is now in production.
+full-stack developer in são paulo, moving into cybersecurity. i work with python, c#, php, javascript and flutter, from freelance projects to a system i built alone that is now in production.
 
-- Currently full-stack developer at **MenthorX**, since 2025
-- Postgraduate in cybersecurity, starting 2027
-- Data Science at FIAP, 2026
-
----
-
-### Projects · 制作
-
-- **MXCustódia**: Receivables assignment system, built alone, in production
-- **[Garage 66](https://garage66.store)**: Freelance
+- currently full-stack developer at **menthorx**, since 2025
+- postgraduate in cybersecurity, starting 2027
+- data science at fiap, 2026
 
 ---
 
-### Tech · 技術
+### projects · 制作
 
-**Languages**
+- **mxcustódia**: receivables assignment system, built alone, in production
+- **[garage 66](https://garage66.store)**: freelance
+
+---
+
+### tech · 技術
+
+**languages**
 
 <p>
-  <img src="./assets/tech-python.svg" height="24" alt="Python" />
-  <img src="./assets/tech-csharp.svg" height="24" alt="C#" />
-  <img src="./assets/tech-php.svg" height="24" alt="PHP" />
-  <img src="./assets/tech-javascript.svg" height="24" alt="JavaScript" />
+  <img src="./assets/tech-python.svg" height="24" alt="python" />
+  <img src="./assets/tech-csharp.svg" height="24" alt="c#" />
+  <img src="./assets/tech-php.svg" height="24" alt="php" />
+  <img src="./assets/tech-javascript.svg" height="24" alt="javascript" />
 </p>
 
-**Frameworks**
+**frameworks**
 
 <p>
-  <img src="./assets/tech-flutter.svg" height="24" alt="Flutter" />
+  <img src="./assets/tech-flutter.svg" height="24" alt="flutter" />
 </p>
 
-**Tools**
+**tools**
 
 <p>
-  <img src="./assets/tech-postgresql.svg" height="24" alt="PostgreSQL" />
+  <img src="./assets/tech-postgresql.svg" height="24" alt="postgresql" />
   <img src="./assets/tech-n8n.svg" height="24" alt="n8n" />
-  <img src="./assets/tech-git.svg" height="24" alt="Git" />
+  <img src="./assets/tech-git.svg" height="24" alt="git" />
 </p>
 
 ---
 
-### Connect · 連絡
+### connect · 連絡
 
 <p>
-  <a href="https://www.linkedin.com/in/matttexe/"><img src="./assets/link-linkedin.svg" height="28" alt="LinkedIn" /></a>
-  <a href="https://x.com/mattttdev"><img src="./assets/link-x.svg" height="28" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/matttexe/"><img src="./assets/link-linkedin.svg" height="28" alt="linkedin" /></a>
+  <a href="https://x.com/mattttdev"><img src="./assets/link-x.svg" height="28" alt="x" /></a>
   <a href="mailto:matttt.dev@gmail.com"><img src="./assets/link-email.svg" height="28" alt="email" /></a>
 </p>
 
 ---
 
-<p align="center"><em>"Fall seven times, stand up eight."</em><br />七転び八起き</p>
+<p align="center"><em>"fall seven times, stand up eight."</em><br />七転び八起き</p>
