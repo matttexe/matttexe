@@ -16,9 +16,9 @@
 
 full-stack developer in são paulo, moving into cybersecurity. i work with python, c#, php, javascript and flutter, from freelance projects to a system i built alone that is now in production.
 
-- currently full-stack developer at **menthorx**, since 2025
-- postgraduate in cybersecurity, starting 2027
-- data science at fiap, 2026
+- full-stack developer at **menthorx**, 2025 – 2026
+- postgraduate in cybersecurity at acadi-ti, starting 2027
+- graduated in data science at fiap, 2026
 
 ---
 
